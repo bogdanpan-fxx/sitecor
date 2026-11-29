@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corala PROMUSICA - Gheorghe Dimancea · Târgoviște</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.svg" alt="PROMUSICA - Gheorghe Dimancea" class="logo-img">
+      <span>PROMUSICA - Gheorghe Dimancea</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#acasa">Acasă</a></li>
+      <li><a href="#despre">Despre</a></li>
+      <li><a href="#evenimente">Concerte</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="burger">☰</div>
+  </nav>
+
+  <section id="acasa" class="hero">
+    <div class="hero-content">
+      <p class="tagline">Din 2010 · Muzică corală de calitate</p>
+      <h1>Corala <em>PROMUSICA - Gheorghe Dimancea</em></h1>
+      <div class="divider"></div>
+      <p class="subtitle">Armonia vocilor care ating sufletul</p>
+      <a href="#contact" class="btn">Devino membru</a>
+    </div>
+  </section>
+
+  <section id="despre" class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>Despre Cor</h2>
+      <div class="line"></div>
+    </div>
+    <div class="about-container">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=700" alt="Cor">
+      </div>
+      <div class="about-text">
+        <p class="lead">O poveste despre pasiune, dedicare și armonie.</p>
+        <p>Corala <strong>PROMUSICA - Gheorghe Dimancea</strong> reunește voci tinere și experimentate sub bagheta dirijorului <strong>Nume Dirijor</strong>. De peste un deceniu, aducem muzica corală mai aproape de public prin concerte, festivaluri și colaborări artistice.</p>
+        <ul class="stats">
+          <li><strong>40+</strong><span>membri</span></li>
+          <li><strong>100+</strong><span>concerte</span></li>
+          <li><strong>15</strong><span>ani</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="evenimente" class="section bg-cream">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2>Concerte Viitoare</h2>
+      <div class="line"></div>
+    </div>
+    <div class="events-list">
+      <div class="event-row">
+        <div class="event-date"><span>15</span>DEC</div>
+        <div class="event-info">
+          <h3>Concert de Crăciun</h3>
+          <p>Sala Palatului · București</p>
+        </div>
+        <div class="event-time">19:00</div>
+        <a href="#" class="event-btn">Bilete →</a>
+      </div>
+      <div class="event-row">
+        <div class="event-date"><span>22</span>DEC</div>
+        <div class="event-info">
+          <h3>Colinde Tradiționale</h3>
+          <p>Catedrala Mitropolitană</p>
+        </div>
+        <div class="event-time">18:30</div>
+        <a href="#" class="event-btn">Bilete →</a>
+      </div>
+      <div class="event-row">
+        <div class="event-date"><span>10</span>IAN</div>
+        <div class="event-info">
+          <h3>Concert de Anul Nou</h3>
+          <p>Ateneul Român</p>
+        </div>
+        <div class="event-time">20:00</div>
+        <a href="#" class="event-btn">Bilete →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerie" class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2>Galerie</h2>
+      <div class="line"></div>
+    </div>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=500" alt="1">
+      <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=500" alt="2">
+      <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500" alt="3">
+      <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=500" alt="4">
+      <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500" alt="5">
+      <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" alt="6">
+    </div>
+  </section>
+
+  <section id="contact" class="section bg-dark">
+    <div class="section-header light">
+      <span class="section-num">04</span>
+      <h2>Contact</h2>
+      <div class="line"></div>
+    </div>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Vrei să cânți cu noi?</h3>
+        <p>Repetiții: Marți & Joi, 18:00</p>
+        <div class="contact-detail">📧 contact@lapromusica.ro</div>
+        <div class="contact-detail">📞 +40 700 000 000</div>
+        <div class="contact-detail">📍 Str. Muzicii 1, București</div>
+      </div>
+      <form class="contact-form" id="form">
+        <input type="text" placeholder="Nume" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mesaj" rows="4"></textarea>
+        <button type="submit" class="btn">Trimite</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Corala PROMUSICA - Gheorghe Dimancea</p>
+    <div class="social">
+      <a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
